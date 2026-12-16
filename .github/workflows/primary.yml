@@ -26,7 +26,7 @@ jobs:
   primary:
     name: Primary
     timeout-minutes: 30
-    runs-on: macos-15
+    runs-on: macarm-macos-15
     steps:
       - uses: actions/checkout@v6
 
@@ -42,7 +42,7 @@ jobs:
   spm:
     name: macOS tests (Swift Package Manager)
     timeout-minutes: 30
-    runs-on: macos-15
+    runs-on: macarm-macos-15
     steps:
       - uses: actions/checkout@v6
       - name: Check Core Foundation path ownership
@@ -55,7 +55,7 @@ jobs:
   cocoapods:
     name: Cocoapods
     timeout-minutes: 30
-    runs-on: macos-15
+    runs-on: macarm-macos-15
     steps:
       - uses: actions/checkout@v6
       - name: Lint Podspec
